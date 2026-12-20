@@ -68,6 +68,7 @@ end)
 
 hl.env("XCURSOR_SIZE", "15")
 hl.env("HYPRCURSOR_SIZE", "15")
+hl.env("STEAM_FORCE_DESKTOPUI_SCALING", "1.5")
 
 
 -----------------------
@@ -236,6 +237,16 @@ hl.config({
     },
 })
 
+
+----------------
+----  XWAYLAND  ----
+----------------
+
+hl.config({
+    xwayland = {
+        force_zero_scaling = true,
+    },
+})
 
 ----------------
 ---- LAYERS ----

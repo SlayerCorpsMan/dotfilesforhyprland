@@ -1,0 +1,16 @@
+hyprland
+waybar
+mako
+matugen
+hyprpaper
+hyprlauncher
+wlogout
+blueman
+plasma-nm
+kf6-kcmutils
+konsole
+dolphin
+fontawesome-7-free-fonts
+fontawesome-7-brands-fonts
+jetbrains-mono-fonts
+libnotify

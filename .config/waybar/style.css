@@ -1,0 +1,96 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "DejaVu Sans Mono", monospace;
+  font-size: 12px;
+  min-height: 0;
+  border: none;
+}
+
+window#waybar {
+  background-color: transparent;
+  color: #e6e6ea;
+  border: none;
+}
+
+/* Paint the pill on the inner box, not the window, so the window's
+   rectangular surface stays transparent around the rounded corners. */
+window#waybar > box {
+  background-color: #1c1c20;
+  border: 1px solid #323238;
+  border-radius: 18px;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+  padding: 0 14px;
+}
+
+#workspaces button {
+  padding: 0 7px;
+  margin: 0 1px;
+  color: #bcbcc4;
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  border-radius: 999px;
+  box-shadow: none;
+  text-shadow: none;
+  outline: none;
+  min-width: 0;
+  min-height: 0;
+}
+
+#workspaces button.active {
+  color: #1c1c20;
+  background-color: #f2f2f4;
+}
+
+#workspaces button:hover {
+  background-color: #55555e;
+  color: #e6e6ea;
+}
+
+#window {
+  color: #e6e6ea;
+  padding: 0 12px;
+}
+
+#tray {
+  padding: 0 6px;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+  -gtk-icon-effect: highlight;
+  background-color: #eb4d4b;
+}
+
+#network,
+#bluetooth {
+  font-family: "Font Awesome 7 Free", "Font Awesome 7 Brands";
+  font-size: 14px;
+  color: #e6e6ea;
+  padding: 0 8px;
+}
+
+#network.disconnected,
+#network.disabled,
+#bluetooth.off,
+#bluetooth.disabled,
+#bluetooth.no-controller {
+  color: #77777f;
+}
+
+#clock {
+  color: #e6e6ea;
+  padding: 0 10px;
+}
+
+#custom-power {
+  color: #e6e6ea;
+  padding: 0 10px 0 6px;
+  font-size: 14px;
+}

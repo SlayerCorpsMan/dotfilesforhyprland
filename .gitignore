@@ -1,0 +1,7 @@
+*.swp
+*.swo
+*~
+
+.config/hypr/colors.lua
+.config/waybar/colors.css
+.config/mako/colors

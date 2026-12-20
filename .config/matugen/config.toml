@@ -1,0 +1,10 @@
+[config]
+
+[config.wallpaper]
+set = true
+command = "hyprctl hyprpaper wallpaper 'eDP-1, {{ image }}, cover'"
+
+[templates.hyprland]
+input_path = '~/.config/matugen/hyprland-colors.lua'
+output_path = '~/.config/hypr/colors.lua'
+post_hook = 'hyprctl reload'
